@@ -1,0 +1,3 @@
+Q1. How to install?
+
+A1. Place downloaded file in C:\Users\<Your name>\AppData\Roaming\Betterdiscord\themes, restart Discord, apply theme
